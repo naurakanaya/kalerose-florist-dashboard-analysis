@@ -1,0 +1,7 @@
+@"
+data/*.pdf
+data/processed/rows_need_review.csv
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+"@ | Out-File -Encoding utf8 .gitignore
