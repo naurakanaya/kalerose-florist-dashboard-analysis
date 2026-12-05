@@ -2,7 +2,7 @@
 
 Proyek pengolahan data order Kalerose Florist dari PDF export Google Sheets menjadi dataset terstruktur dan bersih untuk analisis bisnis serta visualisasi menggunakan Looker Studio.
 
-**Dashboard:** [Link Looker Studio — akan ditambahkan setelah dashboard selesai]
+**Dashboard:** https://datastudio.google.com/reporting/854db792-4e25-477c-923c-0e09974a86d9
 
 ---
 
